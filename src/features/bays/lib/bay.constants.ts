@@ -1,0 +1,43 @@
+import type { BayState } from "../types/bay.types";
+
+export const INITIAL_BAYS: BayState[] = [
+  {
+    id: "bay-1",
+    type: "engine-upgrade",
+    name: "Engine Upgrade",
+    level: 1,
+    baseIncome: 12,
+    speed: 1,
+    quality: 1,
+    efficiency: 1,
+    upgradeCostBase: 100,
+    isUnlocked: true,
+    position: { x: 20, y: 30 },
+  },
+  {
+    id: "bay-2",
+    type: "paint-work",
+    name: "Paint Work",
+    level: 1,
+    baseIncome: 8,
+    speed: 1,
+    quality: 1,
+    efficiency: 1,
+    upgradeCostBase: 80,
+    isUnlocked: true,
+    position: { x: 50, y: 35 },
+  },
+  {
+    id: "bay-3",
+    type: "performance-tuning",
+    name: "Performance Tuning",
+    level: 1,
+    baseIncome: 15,
+    speed: 1,
+    quality: 1,
+    efficiency: 1,
+    upgradeCostBase: 140,
+    isUnlocked: true,
+    position: { x: 75, y: 28 },
+  },
+];
